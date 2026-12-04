@@ -41,7 +41,7 @@ This project is a simple React application that demonstrates React Router and Fi
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone git clone https://github.com/Noman-Sayed/react-firebase-assignment.git
 ```
 
 Navigate to the project folder:
